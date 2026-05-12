@@ -1,0 +1,293 @@
+MANUAL DE VOZ Y TONO | CONTENIDO
+Tabla de Contenido
+
+Introducción
+Resumen
+Personalidad y voz del Banco de Bogotá
+Tono del Banco de Bogotá
+    Elementos de comunicación y sus tonos
+    Matices del tono
+Estilo del Banco de Bogotá
+Gramática y ortografía
+    Siglas
+    Números
+    La coma
+    El punto
+    Uso de mayúscula
+    Los anglicismos
+    Buenas prácticas
+Anexos
+    Siglas
+
+MANUAL DE VOZ Y TONO | INTRODUCCIÓN
+1. Introducción
+Esta primera versión del Manual de Voz y Tono persigue un único objetivo: que conozcas cómo habla el Banco de Bogotá desde canales y productos digitales.
+El Banco de Bogotá nos habla todo el tiempo, nos cuenta historias, nos da instrucciones y nos pregunta constantemente. Por eso, es importante descubrir desde la escritura, cuál es su personalidad, en qué tono se comunica y bajo qué circunstancias este tono cambia.
+El diseño de experiencias involucra tanto la parte visual como la forma en la que contamos historias. Así que, es importante tener pautas claras para hacer que la lectura del usuario sea efectiva, agradable y práctica.
+
+MANUAL DE VOZ Y TONO | RESUMEN
+2. Resumen
+A lo largo de los capítulos encontrarás los elementos fundamentales para construir conversaciones fluidas, empáticas y consistentes entre el Banco de Bogotá y las personas. Así mismo, aspectos claves de la personalidad, pautas de escritura, ortografía y redacción. Los ítems más importantes se resumen así:
+
+El Banco de Bogotá es:
+Práctico, con gracia y muy sincero, así está definida su personalidad y por esto mismo la voz que comunica todos sus productos y servicios.
+
+El Tono del Banco de Bogotá es:
+Empático y se amolda al momento que está viviendo la persona. Así, podrá ser motivador y sorprendente para dar a conocer sus productos; directo y preciso en el momento de solicitar datos o resolutivo y cercano cuando haya inconvenientes.
+En este manual podrás encontrar el viaje del usuario, las posibles emociones que está viviendo y los tonos recomendados para la redacción de los textos en cada situación.
+
+El estilo del Banco de Bogotá es:
+Sencillo, cercano y respetuoso, por esto:
+- Es claro, conciso y útil.
+- Habla de tú en todas sus pantallas.
+- Habla de usted en comunicaciones personales.
+- Usa la voz activa.
+- Evita las negaciones.
+- No usa tecnicismos.
+- Es inclusivo.
+
+MANUAL DE VOZ Y TONO | PERSONALIDAD Y VOZ DEL BANCO DE BOGOTÁ
+3. Personalidad y voz del Banco de Bogotá
+Hemos visto cómo cambia la manera de viajar, de comprar, de ahorrar, de ir al banco y, claro, de hablar. Por esto, ponemos la mirada en las palabras para conocer cómo habla el Banco de Bogotá.
+Nuestros atributos de personalidad definen la voz con la que nos presentamos y queremos que nos conozcan, eligiendo cada palabra para que sea clara y útil. Pensamos en la persona, aquella que tiene una ilusión, una necesidad o sencillamente una situación y queremos ir más allá de una simple conexión, por eso nos renovamos y queremos construir realidades para que permanezcan y signifiquen.
+
+Por eso somos: Y no somos:
+Prácticos Teóricos
+Con gracia Antipáticos
+Muy sinceros Engañosos
+
+Prácticos
+Dejamos lo sofisticado a los bancos de Wall Street.
+Escribimos lo necesario, sin dar rodeos.
+Nos dirigimos con cercanía y nos enfocamos en lo que importa y necesita la persona.
+Nos enfocamos en lo esencial y vamos al punto.
+Entendemos lo que la persona está necesitando y empatizamos con sus sentimientos, para así responder a su confianza.
+
+Correcto
+Hablamos de tú: “Pagaste tu factura”.
+Personalizamos la experiencia: “Hola, Aristóbulo”.
+Somos inclusivos: “Te damos la bienvenida al...”.
+Usamos lenguaje comprensible: “Conoce en nuestro simulador cuánto dinero ganará tu inversión y así tomarás la mejor opción”.
+Preferimos las frases cortas: “Ingresa tus datos, crea tu cuenta y abre tu CDT”.
+
+Incorrecto
+Hablamos de usted: “Pagó su factura”.
+No usamos generalidades: “Estimado(a) usuario(a)”.
+No usamos términos de un sólo género: “Bienvenido a... / Estás seguro...”.
+No excluimos con el lenguaje: “Simule la tasa interna de retorno TIR e invierta su dinero con nosotros”.
+No presentamos bloques de texto: “Para abrir un CDT necesitarás algunos datos personales, financieros y de residencia, además de tener una cuenta de ahorros o de crédito vigente con nosotros”.
+
+Con gracia
+Le damos a la cotidianidad la magia que se merece.
+Somos auténticos.
+Hablamos en positivo.
+Mantenemos un enfoque optimista y constructivo.
+Los asuntos que afectan negativamente a las personas los manejamos con tacto y empatía.
+
+Correcto
+Usamos la voz activa: “Actualizaste tu contraseña”. “Enviemos la carta a tu correo”.
+Usamos un lenguaje cotidiano y común: “Nos alegra comunicarte que la plataforma RADIAN ya se encuentra disponible”.
+Hablamos en positivo: “En este momento estamos trabajando para solucionar una falla. Por favor, inténtalo más tarde”.
+
+Incorrecto
+No usamos la voz pasiva: “Tu contraseña ha sido actualizada”. “La carta fue enviada a tu correo”.
+No usamos palabras de jergas específicas: “Muy chimbita este giro”. “Estamos en el coro de la plata”.
+Evitamos los “no” o la doble negación: “No hay ningún momento en que no te acompañemos”.
+
+Muy sinceros
+Informamos lo bueno, lo malo y lo neutral, sin letra menuda.
+Hablamos claro y sin adornos innecesarios.
+Presentamos información actualizada y veraz.
+Buscamos que las personas tomen decisiones informadas.
+
+Correcto
+Damos mensajes directos, ordenados y eficaces: “Pagaste tu factura”.
+Usamos términos cotidianos: “Ingresa el código que enviamos a tu celular registrado”.
+
+Incorrecto
+No somos ambiguos: “Selecciona las opciones de pago que mejor se adapten a tus necesidades para el crédito solicitado”.
+No usamos términos técnicos: “Ingresa la OTP que enviamos a tu móvil para validar nuestros registros”.
+
+MANUAL DE VOZ Y TONO | TONO DEL BANCO DE BOGOTÁ
+4. Tono del Banco de Bogotá
+Para el Banco de Bogotá el tono es la mejor manera de mostrar empatía y de acompañar al cliente en la situación que está viviendo, entendiendo que esto varía según la necesidad, el producto o el objetivo.
+Por medio de un mapa de usuario (journey map), identificamos los momentos de interacción, puntos de dolor y las posibles emociones que rodean a las personas al interactuar en los canales digitales del Banco de Bogotá, así como el tono que recomendamos utilizar en cada momento.
+
+Para interpretarlo más fácilmente, tenemos:
+- 3 principales emociones que representamos: positiva (@), neutra (@) y negativa (C).
+- 6 etapas por las que atraviesan las personas: desear, informar, decidir/solicitar, adquirir, usar y retener.
+- 3 rasgos de comunicación: seductor, orientador y cautivador.
+Los rasgos de comunicación nos ayudarán a entender los elementos de comunicación y sus tonos para redactar.
+
+(Aquí sigue una tabla compleja que se representará textualmente por ahora)
+
+Etapa: Desear
+Características del texto: Enfatizan los beneficios. Muestran cifras que reafirmen las ventajas del producto. Resaltan el respaldo que tiene el Banco de Bogotá. Indican cómo el producto puede resolver problemas, suplir necesidades o facilitar la vida. Son originales y creativos.
+Emociones: Alegría, Confianza, Sorpresa, Anticipación, Amor, Optimismo.
+Tono: Entusiasta, Convincente, Persuasivo, Creíble, Confiable.
+Ejemplo: ¿Cómo vas con tus planes de viajar? Conoce la tarjeta de crédito que por cada compra te da millas y millas.
+
+Etapa: Informar
+Características del texto: Deben atraer. Utilizan palabras clave (SEO). Usan lenguaje claro y útil. Responden a una necesidad informativa. Muestran las características y beneficios de los productos.
+Emociones: Duda, Curiosidad, Necesidad, Carencia.
+Tono: Sorprendente, Cautivador, Oportuno, Explicativo.
+Ejemplo: ¡Tu momento para independizarte llegó! Calcula la inversión de tu vivienda y da el paso. Logra la preaprobación de tu crédito de vivienda en minutos, sin papeles y 100% digital. Calcula tu inversión en nuestro simulador y tendrás la aprobación en 48 horas.
+
+Etapa: Decidir/Solicitar
+Características del texto: Deben anunciar los pasos que la persona tendrá que dar. Indican en qué paso se encuentra. Anuncian instrucciones precisas. Deben dar mensajes de corrección. Muestran si es obligatorio u opcional diligenciar los campos.
+Emociones: Neutralidad, Atención, Tedio.
+Tono: Directo, Preciso, Ordenado.
+Ejemplo: Validaremos tu identidad. Solo serán 3 pasos: 1. Foto de tu cara. 2. Movimiento de tu cara. 3. Fotos de tu cédula.
+
+Etapa: Adquirir (Negación, Espera, Aprobación, Firmas)
+- Espera de aprobación: Textos detallados. Indican el estado de la solicitud. Idealmente muestran en qué fecha tendrá una posible respuesta. Tono: Cercano, Informativo, Amable.
+- Aprobación: Textos positivos (bienvenida, buenas noticias, confirmaciones). Refuerzan las características del producto. Indican las instrucciones de uso. Recuerdan las condiciones del producto. Cuentan los próximos pasos que debe dar. Tono: Cercano, Positivo, Emocional. Ejemplo: ¡Buenas noticias, Leonardo! Tienes un crédito aprobado para tu vehículo por $100.000.000.
+- Rechazo: Usan voz activa. Si el producto y las características lo permiten, indican el porqué de la negativa. Dan opciones de nuevos productos que se adapten a su necesidad. Muestran disposición del Banco a atenderlo en el futuro. Tono: Cercano, Franco, Resolutivo, Propositivo. Ejemplo: Desafortunadamente, el comité evaluador no aprobó tu solicitud de crédito. Visita una de nuestras oficinas y conoce otras alternativas de financiación.
+- Firmas y protocolos legales: Textos detallados. Debe contener los términos y condiciones del producto/servicio. Tiene las consideraciones del área legal. Tono: Detallado, Preciso, Ordenado, Metódico.
+
+Etapa: Usar
+- Desembolso y aperturas: Textos positivos (Bienvenida, buenas noticias). Generan confianza. Refuerzan las características del producto. Indican las instrucciones de uso. Anuncian los próximos pasos a seguir. Tono: Alegre, emotivo.
+- Uso de canales: Invitaciones a conocer y usar los canales. Traen instructivos agradables y que motiven a la descarga o el uso. Tienen CTA que lleven a la descarga y registro en App Banca Móvil o Banca Virtual. Tono: Instructivo, Práctico, Provocador.
+- Pagos - Cobros: Uso de negrillas o resaltados para marcar cifras o fechas importantes. Muestran todas las alternativas y opciones de pago que tiene el producto. Tienen el estado de pago y sus condiciones. Son directos y explicativos. Tienen CTA directo a pagos. Tono: Preciso, Directo, Ágil.
+- PQRS: Indican la disposición del Banco a escuchar. Deben señalar en qué estado está su PQRS. Indican posibles fechas de respuesta. Dan alternativas de solución. Tono: Empático, Explicativo, Resolutivo, Franco. Ejemplo de estado: En Trámite, Trámite Extendido, Resuelta.
+
+Etapa: Retener
+- Encuestas, Garantías, Seguimiento, Ofertas, Posventa.
+- Tono: Directo, Motivacional, Agradecido, Cautivador, Explicativo, Puntual, Versátil, Ágil.
+- Ejemplo Encuesta: ¿Consideras que la información suministrada en finanzas es: 1. Muy Clara 2. Clara 3. Incompleta 4. Confusa 5. Incomprensible?
+
+4.1. Elementos de comunicación
+- Títulos: Directos, Humanos, Emocionales, Creativos. Deben atraer. Tienen palabras clave (SEO). No llevan punto final.
+- Subtítulos: Directos. Deben ser jerárquicos. No llevan punto final.
+- Descripciones / Cuerpo de texto: Argumentativo, Conversacional, Complementario. Explican una idea por párrafo. Van de lo más importante a los detalles. Utilizan negrillas para resaltar ideas. Se recomienda hasta 20 palabras por frase.
+- Viñetas / Bullets: Precisos, Directos, Frontales. Cada viñeta debe ser independiente. Deben tener el mismo patrón. Llevan punto final si son frases, no si son palabras.
+- Llamado a la acción (CTA): Directos, Explícitos, Accionables, Imperativos. Deben dejar clara la acción o destino.
+- Alertas / Pop-up: Directos, Informativos, Resolutivos. Ayudan a evitar errores. Presentan información relevante.
+- Tooltip: Explicativos. Tienen información breve y relevante. Llevan una definición o ayuda al usuario.
+
+4.2. Matices del tono
+Clasificamos los textos en: mensajes motivadores, textos guía, textos no esperados y textos de recopilación.
+
+- Mensajes motivadores (Onboarding, Home page, Mensajes promocionales): Tono cercano, emocional, didáctico, sencillo.
+- Mensajes guía (Beneficios, condiciones, verificación, completar datos): Tono explicativo, descriptivo, conversacional, claro, directo, ordenado.
+- Mensajes no esperados (Errores 404, fallas, negaciones): Tono amable, directo, con gracia, simpático, detallado, resolutivo, propositivo.
+- Mensajes de recopilación (Encuestas): Tono cercano, sencillo, práctico.
+
+MANUAL DE VOZ Y TONO | ESTILO DEL BANCO DE BOGOTÁ
+5. Estilo del Banco de Bogotá
+El Banco de Bogotá maneja dos macrosegmentos de clientes: Personas naturales y Personas jurídicas.
+
+Persona natural:
+Para el 90% de los clientes (segmento masivo), buscamos una relación de cercanía y confianza, por esto se le trata de tú.
+- Trato de tú: "¿Cómo podemos ayudarte?", "Un asesor en línea te ayudará."
+Para el segmento afluente (preferente y premium) el trato sigue siendo de tú en pantallas, con un tono profesional pero accesible. El saludo es "Buen día".
+
+Persona jurídica (Pymes, mediana empresa, corporativo, etc.):
+Mantenemos la formalidad y la cortesía, pero siendo cercanos, empáticos y cordiales. Se mantiene el trato de tú en plataformas y portales.
+- Trato de tú: "Te informamos que las nuevas fechas de recaudo...", "contactándote con tu Gerente de Relación."
+Excepción: Al gremio de Cafeteros se les hablará en tercera persona en comunicaciones generales (Lineamiento de la Federación Nacional de Cafeteros).
+
+Banboger (Colaboradores):
+Nos dirigimos de tú a todo el talento Banboger con un tono fresco y auténtico.
+
+Voz activa y voz pasiva:
+Usamos la voz activa. Supone la presencia de un sujeto que realiza la acción de manera directa.
+- Voz activa (Correcto): "Hemos cerrado tu cuenta porque...", "Estamos solucionando el error.", "Firmamos tu carta de aprobación."
+- Voz pasiva (Incorrecto): "Se ha tomado la decisión de cerrar tu cuenta.", "Este error se solucionará en instantes.", "Tu carta de aprobación ha sido firmada."
+
+MANUAL DE VOZ Y TONO | GRAMÁTICA Y ORTOGRAFÍA
+6. Gramática y ortografía
+Recomendaciones basadas en la RAE y Fundéu.
+
+6.1. Siglas
+- Se escriben sin puntos ni espacios (FGA, NMV, NIT).
+- Si no es clara, se traduce en la primera mención: Fondo de Garantías (FGA).
+- Acrónimos de más de 4 letras que son nombres propios, solo inicial mayúscula (Unicef).
+- Nombres comunes se escriben en minúscula (pyme).
+- No tienen plural con apóstrofe ni 's'. (Correcto: los CDT. Incorrecto: los CDT's).
+
+6.2. Números
+- Escribir con cifras montos de dinero, porcentajes, etc. (20%, $4.000.000).
+- Usar punto para separar miles y coma para decimales.
+- Escribir números incluso al inicio de una oración ("4 hábitos para mejorar...").
+- Se puede mezclar cifras y palabras ("34 billones de pesos").
+
+6.3. La coma
+- Señala una pausa breve.
+- Para separar enumeraciones ("Compra, acumula millas, gana y disfruta...").
+- Coma vocativa, para nombrar al interlocutor ("Hola, Juan.", "Esto es para ti, Paula.").
+- Comas explicativas ("Cuando tengas los documentos, incluido el comprobante de pago, sube la información.").
+
+6.4. El punto
+- Usar punto seguido para separar ideas completas.
+- Títulos, subtítulos o eslóganes no llevan punto final.
+- No se usan puntos en la escritura de los años (19 de febrero de 2023).
+- No se pone punto final después de signos de interrogación/exclamación o antes de paréntesis/comillas de cierre.
+
+6.5. Uso de mayúsculas
+- Nombres propios de productos si van con el nombre del Banco ("Cuenta de Ahorros de Nómina del Banco de Bogotá"). Si no, en minúscula ("Utiliza tu tarjeta débito...").
+- "Banco de Bogotá" siempre con mayúsculas iniciales.
+- Nombres propios, cargos, ciudades, entidades, etc. ("El Vicepresidente Comercial", "En la localidad de Puente Aranda").
+
+6.6. Los anglicismos
+- Si el término no es habitual, se debe traducir o explicar.
+
+6.7. Buenas prácticas
+- Pensar en el objetivo, público y momento del flujo.
+- Oraciones de máximo 20 palabras.
+- Usar subtítulos.
+- Iniciar redacción en mobile para evitar bloques de texto.
+- Evitar sesgos, redactar para el cliente.
+- Usar más verbos que sustantivos.
+- Organizar la información de lo más importante a los detalles.
+- No fiarse solo del autocorrector.
+- Leer y releer. Pedir una segunda opinión.
+- Mantener la consistencia de términos.
+- Asegurarse de que los CTA sean explícitos.
+- Revisar y actualizar el contenido regularmente.
+
+MANUAL DE VOZ Y TONO | ANEXOS
+7. Anexos
+7.1. Siglas
+1. BdB - Banco de Bogotá: Uso interno, no para cliente.
+2. CDT - Certificado de Depósito a Término.
+3. CRM - Customer Relationship Management.
+4. CUDE - Código Único de Documento Electrónico.
+5. CUFE - Código Único de Facturación Electrónica.
+6. DTF - Depósito a Término Fijo.
+7. EA - Efectivo Anual.
+8. ESG - Environmental, Social and Governance.
+9. FGA - Fondo de Garantías.
+10. Fidubogotá: Fiduciaria del Banco de Bogotá.
+11. FNG - Fondo Nacional de Garantías.
+12. Fondos ESG - Fondos Medioambientales, Sociales y de Gobernanza.
+13. GBI - Government Bond Index.
+14. GCF - Fondo Verde del Clima.
+15. GHG - Protocolo de gases efecto invernadero.
+16. GISD - Alianza Global de Inversores por el Desarrollo Sostenible.
+17. GMF 4x1.000 - Gravamen de Movimientos Financieros.
+18. GRI - Global Reporting lnitiative.
+19. Grupo AVAL - Grupo de Acciones y Valores S.A.
+20. IBR - Indicador Bancario de Referencia.
+21. IIC - Institución de Inversión Colectiva.
+22. IPC - Índice de Precios al Consumidor.
+23. IPVNBR - Índice de Precios de Vivienda Nueva.
+24. IPVU - Índice de Precios de Vivienda Usada.
+25. ISR - Impuesto sobre la Renta.
+26. Ley FATCA - Ley de Cumplimiento Fiscal de Cuentas Extranjeras.
+27. NFDR - Directiva sobre información no financiera.
+28. NMV - Tasa Nominal Mes Vencido.
+29. ODS - Objetivos de Desarrollo Sostenible.
+30. OTP - One Time Password.
+31. PQRS - Peticiones, Quejas, Reclamos y Sugerencias.
+32. Pyme - Pequeñas y medianas empresas.
+33. RADIAN: Plataforma de la DIAN para facturas electrónicas.
+34. ROA - Return on Assets.
+35. Sarlaft - Sistema de Autocontrol y Gestión del Riesgo de Lavado de Activos y Financiación del Terrorismo.
+36. SFDR - Reglamento de Divulgación de Finanzas Sostenibles.
+37. TRM - Tasa Representativa del Mercado.
+38. UVR - Unidad de Valor Real.
+39. FOGAFÍN - Fondo de Garantías de Instituciones Financieras.
+40. VTUP - Valor Total Unificado del Pasivo.
+
+Gracias 
